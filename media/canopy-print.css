@@ -14,6 +14,7 @@ html { font-size: 8.4pt; }
   --measure: 132mm;
   --gap: 7mm;
   --date: 20mm;
+  --lh: 1.5;
 }
 
 body {
@@ -56,7 +57,7 @@ body {
 a { text-decoration: none; }
 
 .cv-section {
-  padding: 3.5mm 0;
+  padding: 3.1mm 0;
 }
 
 .cv-section h2 {
@@ -79,6 +80,16 @@ li,
   column-gap: 6mm;
 }
 
+/* guest-lecture courses as one run-on paragraph on paper */
+#teaching + .section-body .dated + ul li {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+#teaching + .section-body .dated + ul li::before { content: none; }
+#teaching + .section-body .dated + ul li:not(:last-child)::after { content: "; "; }
+
 /* journals on one line on paper */
 #peer-reviewer-for + .section-body ul { margin-bottom: 0; }
 
@@ -91,4 +102,7 @@ li,
 #peer-reviewer-for + .section-body li::before { content: none; }
 #peer-reviewer-for + .section-body li:not(:last-child)::after { content: "; "; }
 
-.colophon { padding-top: 3mm; }
+.colophon {
+  padding-top: 1.5mm;
+  line-height: 1.2;
+}

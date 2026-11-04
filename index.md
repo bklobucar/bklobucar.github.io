@@ -89,6 +89,9 @@ He completed his doctorate at SLU in 2021, supervised by a Nordic team spanning 
 * [Klobucar, B., Östberg, J., Jansson, M., Randrup, T. B., 2020. Long-Term Validation and Governance Role in Contemporary Urban Tree Monitoring: A Review. _Sustainability_ 12(14), 5589.](https://doi.org/10.3390/su12145589)
 * [Wiström, B., Busse Nielsen, A., Klobucar, B., Klepec, U., 2015. Zoned selective coppice – A management system for graded forest edges. _Urban Forestry & Urban Greening_ 14(1), 156–162.](https://doi.org/10.1016/j.ufug.2015.01.004)
 
+### Submitted
+* Klobucar, B., Gui, Y., Brown, I., Wang, Z., under review. Same accuracy, different canopy: how model choice shapes historical urban tree canopy maps from archival aerial photography. _International Journal of Applied Earth Observation and Geoinformation_.
+
 ### Doctoral thesis
 * [Klobucar, B., 2021. Residential Urban Forest Assessment Methodologies: A Management Perspective. Doctoral thesis, Swedish University of Agricultural Sciences.](https://pub.epsilon.slu.se/23487/3/klobucar_b_210517.pdf)
 
