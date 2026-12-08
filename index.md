@@ -90,7 +90,7 @@ He completed his doctorate at SLU in 2021, supervised by a Nordic team spanning 
 * [Wiström, B., Busse Nielsen, A., Klobucar, B., Klepec, U., 2015. Zoned selective coppice – A management system for graded forest edges. _Urban Forestry & Urban Greening_ 14(1), 156–162.](https://doi.org/10.1016/j.ufug.2015.01.004)
 
 ### Submitted
-* Klobucar, B., Gui, Y., Brown, I., Wang, Z., under review. Same accuracy, different canopy: how model choice shapes historical urban tree canopy maps from archival aerial photography. _International Journal of Applied Earth Observation and Geoinformation_.
+* Klobucar, B., Gui, Y., Brown, I., Wang, Z., under review. Historical urban tree canopy baselines from aerial photographs: equal accuracy, different canopy. _Urban Forestry & Urban Greening_.
 
 ### Doctoral thesis
 * [Klobucar, B., 2021. Residential Urban Forest Assessment Methodologies: A Management Perspective. Doctoral thesis, Swedish University of Agricultural Sciences.](https://pub.epsilon.slu.se/23487/3/klobucar_b_210517.pdf)
@@ -115,6 +115,7 @@ He completed his doctorate at SLU in 2021, supervised by a Nordic team spanning 
 * Advanced Digital Landscape Analysis with GIS
 
 ### Supervision
+* Hedvig Karlsson, Master's thesis in Landscape Architecture (ongoing, 2026–2027), main supervisor
 * Alice Liu Karsvall, Bachelor's programme Forest and Landscape. Thesis: _Where the farm became forest: a design vision for a nature-based healing cohousing community in Sweden_
 
 ### Pedagogical training
